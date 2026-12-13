@@ -1,0 +1,11 @@
+﻿TDS CHART EXTRACTION
+
+1. Open the authenticated GA6 page.
+2. Check chart availability every 30 seconds.
+3. Open the chart when available.
+4. Extract exact revenue values for every date code.
+5. Validate all dates and integer values.
+6. Generate report.json with assignment and values.
+7. Publish report.json, README.md and extract.txt
+   together in one GitHub commit.
+8. Submit the commit-specific report.json permalink.
